@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lie Today, Save Tomorrow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header id="headerBar" class="headerBar stickyHeader flexContainer coloredBar"></header>
+
+<!-- Page is split into two columns. Both are contained in columnWrapper -->
+<div class="columnWrapper">
+<!-- Side column -->
+<aside id="sidebar" class="sidebar"></aside>
+
+<main class="mainContent">
+    <div class="intro">
+        <h1>Lie Today, Save Tomorrow</h1>
+        <div class="flexContainer pushMiddle">
+            <a href="https://kevinbozarth.itch.io/lie-today-save-tomorrow" target="_blank"><button class="button" type="button">Play prototype on Itch</button></a>
+        </div>
+        <br>
+        <div class="projectShowcase flexContainer pushMiddle">
+            <div class="projectImage">
+                <img src="images/thumbnails/game/lie thumbnail.png" alt="Lie Today, Save Tomorrow">
+            </div>
+        </div>
+    </div>
+
+    <!-- Planning documents -->
+    <div id="planning">
+        <h1 class="sectionHeader">Planning documents</h1>
+        <div class="flexContainer">
+            <div class="pdfViewer" data-pdf="writingFiles\ArcWeave gamejam.pdf"></div>
+            <div class="sheetViewer">
+                <a
+                    href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTkYRX91A28rQo1zygCY3njhkDYKNww69fu1aDKERKrmCFLqSSI7ZPA64JSHR_NwtOvTqHXNMj0L49F/pubhtml?widget=true&amp;headers=false"
+                    target="_blank"
+                    class="sheetPopout">
+                    ↗
+                </a>
+                <iframe 
+                    src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTkYRX91A28rQo1zygCY3njhkDYKNww69fu1aDKERKrmCFLqSSI7ZPA64JSHR_NwtOvTqHXNMj0L49F/pubhtml?widget=true&amp;headers=false"
+                    width="100%"
+                    height="100%"
+                    style="border: none;">
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Linear and branching dialogue -->
+    <div id="dialogue">
+        <h1 class="sectionHeader">Linear and branching dialogue</h1>
+        <div class ="flexContainer">
+            <div class="projectShowcase projectImage">
+                <img src="images/screenshots/Branching DX sample.png">
+            </div>
+            <div class="projectText">
+                <h2>Branching outcomes</h2>
+                <p>The overall plot of the game is linear with state tracking. However, the game features branching elements in dialogue trees and combat outcomes.</p>
+            </div>
+        </div>
+        <br>
+        <div class="flexContainer">
+            <div class="projectShowcase projectImage">
+                <img src="images/screenshots/Canopy barks.png" alt="Barks">
+            </div>
+            <div class="projectText">
+                <h2>Combat barks</h2>
+                <p>I wrote combat barks to add depth to the important characters, but I later scrapped it due to Arcweave's limitations, scope/time constraints, and gameplay pacing.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Character design -->
+    <div id="character">
+        <h1 class="sectionHeader">Character design</h1>
+        <div class="flexContainer"> <!-- Ayana -->
+            <div class="projectShowcase projectImage pushRight">
+                <img src="images/screenshots/Ayana.png" alt="Ayana" style="width: 300px; height: 300px; object-fit: cover;">
+            </div>
+            <div class="projectText">
+                <h2>Ayana the Dryad</h2>
+                <p>Role: Initial protagonist, Condition-based antagonist</p>
+                <p>Visual symbolism: Her <b>red</b> crown is opposite in color from King Scol's <b>blue</b> crown.</p>
+                <p>Name meaning: Ayana means "wildflower".</p>
+                <p>Personality: Fiercely protective, loving, stubborn.</p>
+                <p>Backstory: First known twin Ascension.</p>
+            </div>
+        </div>
+        <br>
+        <div class="flexContainer"> <!-- Florella -->
+            <div class="projectShowcase projectImage pushRight">
+                <img src="images/screenshots/Florella.png" alt="Florella" style="width: 300px; height: 300px; object-fit: cover;">
+            </div>
+            <div class="projectText">
+                <h2>Florella the Dryad</h2>
+                <p>Role: Twin sister, Deceived Voluntary Sacrifice</p>
+                <p>Visual symbolism: Her <b>purple</b> crown is a mid-point between Ayana's <b>red</b> crown and King Scol's <b>blue</b> crown.</p>
+                <p>Name meaning: Florella is derived from "flora" which means flower.</p>
+                <p>Personality: Moralistic, loving.</p>
+                <p>Backstory: First voluntary Ascension in 500 years.</p>
+            </div>
+        </div>
+        <br>
+        <div class="flexContainer"> <!-- Scol -->
+            <div class="projectShowcase projectImage pushRight">
+                <img src="images/screenshots/Scol.png" alt="Scol" style="width: 300px; height: 300px; object-fit: cover;">
+            </div>
+            <div class="projectText">
+                <h2>Scol the Centipede</h2>
+                <p>Role: Tyrannical king</p>
+                <p>Visual symbolism: His <b>blue</b> crown is opposite in color from Ayana's <b>red</b> crown. Centipedes have existed on Earth for a long time, symbolizing Scol's age.</p>
+                <p>Speaking style: His archaic style ("thou", "thy", "ye") adds to his timeless age and authority as an eons-old king.</p>
+                <p>Name meaning: Scol is derived from "Scolopendra" which is Greek for centipede.</p>
+                <p>Personality: Pragmatic, realistic, deceptive.</p>
+                <p>Backstory: King of Canopy since forever.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Worldbuilding -->
+    <div id="worldbuilding">
+        <h1 class="sectionHeader">Worldbuilding</h1>
+        <div class="flexContainer">
+            <div class="projectShowcase projectImage pushRight">
+                <img src="images\thumbnails\game\perpetuaThumbnail.png" alt="Scol">
+            </div>
+            <div class="projectText">
+                <h2>Scol the Centipede</h2>
+                <p>Role: Tyrannical king</p>
+                <p>Visual symbolism: His <b>blue</b> crown is opposite in color from Ayana's <b>red</b> crown. Centipedes have existed on Earth for a long time, symbolizing Scol's age.</p>
+                <p>Speaking style: His archaic style ("thou", "thy", "ye") adds to his timeless age and authority as an eons-old king.</p>
+                <p>Name meaning: Scol is derived from "Scolopendra" which is Greek for centipede.</p>
+                <p>Personality: Pragmatic, realistic, deceptive.</p>
+                <p>Backstory: King of Canopy since forever.</p>
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- Time breakdown -->
+    <div id="breakdown">
+        <h1 class="sectionHeader">Time breakdown</h1>
+        <div class="flexContainer">
+            <div class="projectShowcase projectImage pushRight">
+                <img src="images\screenshots\Canopy time pie.png" alt="Time">
+            </div>
+            <div class="projectText">
+                <h2>Game jam time limit: 72 hours</h2>
+                <p>Brainstorming: 1 hour</p>
+                <p>Writing: 8 hours</p>
+                <p>Music: 2 hours</p>
+                <p>Combat mechanics: 2 hours</p>
+                <p>Arcweave implementation: 6 hours</p>
+                <p>Custom art: 0.5 hours</p>
+                <p>Other visuals: 0.5 hours</p>
+                <p>The rest of the time was spent on academics or sleeping.</p>
+            </div>
+        </div>
+    </div>
+    <br>
+</main>
+
+
+
+</div> <!-- End of columnWrapper -->
+
+<footer id="footerBar" class="footerBar flexContainer coloredBar"></footer>
+
+<script src="bars.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="pdfViewer.js"></script>
+
+</body>
