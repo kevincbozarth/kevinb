@@ -10,9 +10,9 @@ body {
     flex-direction: column;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     /* background-color:rgba(20, 212, 237, 0.532); */
-    background-image: linear-gradient(rgba(255, 251, 0, 0.21), rgba(186, 146, 0, 0.265)), url("images/triangleBackground.PNG");
-    background-size: cover;
-    background-position: center;
+    background-image: linear-gradient(rgba(253, 251, 223, 0.525), rgba(254, 245, 214, 0.534)), url("images/CubeBackground.png"); 
+    /* background-size: cover; */
+    /* background-position: center; */
     background-repeat: repeat;
 }
 
@@ -27,8 +27,8 @@ a:hover {
 a:active {
     color: rgb(220, 164, 53);
 }
-.normalHL a {
-    color: blue;
+.normalHL a { /* normal hyper link */
+    color: #a133c6;
     text-decoration: underline;
 }
 
@@ -47,7 +47,7 @@ a:active {
     content: "";
     flex: 1;
     height: 2px;
-    background-color: rgb(138, 0, 236);
+    background-color: #862ba4;
 }
 .sectionHeader::before {
     margin-right: 20px;
@@ -59,7 +59,7 @@ a:active {
 .thinLine {
     border: none;
     height: 1px;
-    background-color: #636262;
+    background-color: #862ba4;
     margin: 40px;
 }
 
@@ -92,23 +92,40 @@ a:active {
     left: 0; 
 }
 
+.coloredBar {
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+    background-color: #561f9a;
+    padding: 16px 24px;
+    color: white;
+}
+
 .sidebar {
     width: 170px;
     flex-shrink: 0; /* Prevent shrink */
     position: sticky;
     height: fit-content;
+    align-self: flex-start;
+    padding-bottom: 100px;
     top: 40px;
     left: 0px;
     margin-right: 50px;
     padding: 10px;
-    height: 100vh; /* Takes up 100% of the viewport height */
-    /* background-color: #3b50d6; */
-    background-color: hsla(281, 100%, 28%, 0.747); 
+    background-color: #862ba4; 
     color: white;
+
+    clip-path: polygon(
+    0 0, /* Top-left */
+    100% 0, /* Top-right */
+    100% 100%, /* Bottom-right tip */
+    50% calc(100% - 80px), /* Center notch peak */
+    0 100% /* Bottom-left tip */
+  );
 }
 
 .button {
-    background-color:#8336a7;
+    background-color: #862ba4;
     color: white;
     padding: 12px 24px;
     font-size: 16px;
@@ -120,11 +137,11 @@ a:active {
     /* transition: background-color 0.00s ease; */
 }
 .button:hover {
-    background-color:#9047b7;
+    background-color:#942fb6;
     transform: scale(1.01);
 }
 .button:active {
-    background-color:#7431a0;
+    background-color:#8a31a0;
     transform: scale(0.99);
 }
 
@@ -178,15 +195,6 @@ a:active {
     grid-template-columns: 1fr 1fr 1fr;
     min-width: 100px;
     gap: 20px;
-}
-
-.coloredBar {
-    width: 100%;
-    z-index: 1000;
-    box-sizing: border-box;
-    background-color: #562591;
-    padding: 16px 24px;
-    color: white;
 }
 
 /* Regular */
@@ -358,7 +366,10 @@ a:active {
 .motifColumn {
     padding-left: 25px;
     padding-right: 25px;
-    background: rgba(252, 252, 252, 0.336);
+    background: #ffffff75;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding-bottom: 25px;
 }
 
 .motifDouble {
@@ -371,7 +382,7 @@ a:active {
 }
 
 .motifInfo {
-    background-color: rgba(255, 0, 0, 0);
+    /* background-color: rgba(255, 0, 0, 0); */
     padding-bottom: 10px;
 }
 
@@ -387,10 +398,11 @@ a:active {
 }
 
 .audioButton {
-    background: rgba(255, 192, 203, 0);
+    background: rgba(255, 255, 255, 0);
     border: none;
     cursor: pointer;
     transition: all 0.2s ease;
+    padding: 0px;
 }
 .audioButton img {
     max-width: 30px;
