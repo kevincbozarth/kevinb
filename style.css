@@ -76,6 +76,8 @@ a:active {
 .headerPortrait {
     display: flex;
     align-items: center;
+    text-align: left;
+    margin-left: 17px;
 }
 .headerPortrait img {
     max-width: 30px;
@@ -99,6 +101,15 @@ a:active {
     background-color: #561f9a;
     padding: 16px 24px;
     color: white;
+
+    background-image: 
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.137) 0px,
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 80px,
+      transparent 0px
+    );
 }
 
 .sidebar {
@@ -107,13 +118,32 @@ a:active {
     position: sticky;
     height: fit-content;
     align-self: flex-start;
-    padding-bottom: 100px;
-    top: 40px;
+    top: 10px;
     left: 0px;
     margin-right: 50px;
-    padding: 10px;
+    padding-left: 12px;
+    padding-right: 15px;
+    padding-top: 10px;
     background-color: #862ba4; 
+    border-left: 4px solid rgb(255, 196, 1);
+    border-right: 4px solid rgb(255, 196, 1);
     color: white;
+
+    background-image: 
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.04) 0px,
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.06) 0px,
+      rgba(0, 0, 0, 0.06) 1px,
+      transparent 1px,
+      transparent 3px
+    );
 
     clip-path: polygon(
     0 0, /* Top-left */
@@ -366,8 +396,8 @@ a:active {
 .motifColumn {
     padding-left: 25px;
     padding-right: 25px;
-    background: #ffffff75;
-    border: 1px solid black;
+    background: #ffffff4f;
+    border: 1px solid #862ba4;
     border-radius: 5px;
     padding-bottom: 25px;
 }
