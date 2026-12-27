@@ -182,7 +182,7 @@ a:active {
     padding: 5px;
 }
 
-.pushLeft {
+/* .pushLeft {
     display: flex;
     justify-content: left;
     margin-right: auto;
@@ -199,6 +199,35 @@ a:active {
     display: flex;
     justify-content: right;
     margin-left: auto;
+} */
+.pushLeft {
+    text-align: left;
+}
+
+.pushMiddle {
+    text-align: center;
+}
+
+.pushRight {
+    text-align: right;
+}
+
+.divLeft {
+    margin-right: auto;
+    margin-left: 0;
+    justify-content: left;
+}
+
+.divMiddle {
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+}
+
+.divRight {
+    margin-left: auto;
+    margin-right: 0;
+    justify-content: right;
 }
 
 .flexContainer { /* Best for distributing space dynamically along one row */
@@ -275,9 +304,11 @@ a:active {
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: repeat(2, 1fr);
-    background-color: #ffffff;
+    background-color: #ffffff8b;
+    border-radius: 5px;
     min-width: 200px;
     max-width: 350px;
+    padding: 10px;
 }
 .miniShowcase img {
     width: 100%;
@@ -287,6 +318,7 @@ a:active {
     min-width: 200px;
     max-width: 350px;
 }
+
 
 .columnWrapper {
     width: 95%;

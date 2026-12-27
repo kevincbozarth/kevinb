@@ -14,17 +14,18 @@
 
 <aside id="sidebar" class="sidebar"></aside>
 
-<main class ="mainContent">
+<main class="mainContent divMiddle">
     <div class="intro">
         <h1>Music</h1>
-        <div class="flexContainer pushMiddle">
-            <a href="#motifs"><button class="button" type="button">Themes & leitmotifs</button></a>
+        <div class="flexContainer divMiddle">
+            <a href="#motifsDink"><button class="button" type="button">Themes & leitmotifs</button></a>
+            <a href="#lieToday"><button class="button" type="button">Dynamic music</button></a>
             <a href="#bestSnippets"><button class="button" type="button">Best snippets</button></a>
             <a href="https://soundcloud.com/kevin-bozarth" target="_blank"><button class="button" type="button">SoundCloud</button></a>
         </div>
     </div>
 
-    <div id="motifs">
+    <div id="motifsDink">
         <h1 class="sectionHeader normalHL">Leitmotifs fromㅤ<a href="https://open.spotify.com/show/1Y8fcatXh3eecDr0oUYBFk?si=0607e97377f34e7b" target="_blank">DINK: The Musical</a></h1>
         <div class="tripleColumn">
             <!-- Becca's Theme -->
@@ -185,7 +186,121 @@
         </div>
     </div>
 
-    <!-- TODO: CANOPY -->
+    <div id="lieToday">
+        <h1 class="sectionHeader normalHL">Dynamic music & motifs fromㅤ<a href="canopy.html" target="_blank">Lie Today, Save Tomorrow</a></h1>
+        <h2 class="pushMiddle">Combat soundtrack's layers</h2>
+        <div class="doubleColumn divMiddle">
+            <div class="motifColumn divMiddle">
+                <h2>Layer 1: Bass Ostinato</h2>
+                <div class="scoreMotif">
+                    <img src="images\scores\LieToday\BassOstinato.png">
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/BattleOstinato.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>Plays in preparation to a combat encounter</b></div>
+                </div>
+            </div>
+            <div class="motifColumn divMiddle" style="max-width: 500px;">
+                <h2>Layer 2: String Ostinato</h2>
+                <div class="scoreMotif">
+                    <img src="images\scores\LieToday\StringOstinato.png">
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/Layer2.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>Plays upon initiating a combat encounter</b></div>
+                </div>
+            </div>
+            <div class="motifColumn divMiddle" style="max-width: 500px;">
+                <h2>Layer 3a: Florella's Theme</h2>
+                <div class="scoreMotif">
+                    <img src="images\scores\LieToday\AyanaFight.png">
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/Layer3a.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>Plays when Ayana is winning the combat encounter</b></div>
+                </div>
+            </div>
+            <div class="motifColumn divMiddle" style="max-width: 500px;">
+                <h2>Layer 3b: Canopy (Kingdom) Theme</h2>
+                <div class="scoreMotif">
+                    <img src="images\scores\LieToday\ScolFight.png">
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/Layer3b.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>Plays when King Scol is winning the combat encounter</b></div>
+                </div>
+            </div>
+        </div>
+        <h2 class="pushMiddle">Combat state changes active music layers</h2>
+        <div class="tripleColumn divMiddle">
+            <div class="motifColumn">
+                <h2 class="pushMiddle">Main combat soundtrack</h2>
+                <p>Active layers: 1, 2</p>
+                <div class="pushMiddle">
+                    <audio class="audioPlayer" src="audio/LieMusic/BattleRuns.wav" preload="metadata"></audio>
+                    <button class="audioButton divMiddle"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                </div>
+            </div>
+            <div class="motifColumn">
+                <h2 class="pushMiddle">Winning combat as Ayana</h2>
+                <p>Active layers: 1, 2, 3a</p>
+                <div class="pushMiddle">
+                    <audio class="audioPlayer" src="audio/LieMusic/AyanaFight.wav" preload="metadata"></audio>
+                    <button class="audioButton divMiddle"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                </div>
+            </div>
+            <div class="motifColumn">
+                <h2 class="pushMiddle">Winning combat as King Scol</h2>
+                <p>Active layers: 1, 2, 3b</p>
+                <div class="pushMiddle">
+                    <audio class="audioPlayer" src="audio/LieMusic/ScolFight.wav" preload="metadata"></audio>
+                    <button class="audioButton divMiddle"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                </div>
+            </div>
+
+        </div>
+        <h2 class="pushMiddle">The two main themes</h2>
+        <div class="doubleColumn divMiddle">
+            <div class="motifColumn">
+                <div class="pushMiddle"><h2>Florella's Theme</h2></div>
+                <p>Florella is the sister of the protagonist and the villain's deceived sacrifice.</p>
+                <div class="scoreMotif">
+                    <img src="images\scores\LieToday\FlorellaTheme.png">
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/FlorellaTheme.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>Celebrating Florella's voluntary sacrifice</b></div>
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/AyanaFight.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>(3a) Protagonist battles the villain to save Florella's life</b></div>
+                </div>
+            </div>
+            <div class="motifColumn">
+                <div class="pushMiddle"><h2>Canopy's Theme</h2></div>
+                <p>Canopy is the giant tree that houses the entire kingdom, ruled by King Scol.</p>
+                <div class="scoreMotif">
+                    <img src="images\scores\LieToday\CanopyTheme.png">
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/CanopyTheme.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>Canopy's main theme</b></div>
+                </div>
+                <div class="motifDouble">
+                    <audio class="audioPlayer" src="audio/LieMusic/ScolFight.wav" preload="metadata"></audio>
+                    <button class="audioButton"><img class="audioIcon" src="images/icons/play.png" alt="Play"></button>
+                    <div class="motifInfo"><b>(3b) King Scol's determination to save Canopy</b></div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <div id="bestSnippets">
         <div class="sectionHeader pushMiddle"><h1>Best snippets</h1></div>
@@ -222,7 +337,7 @@
                 </div>
                 <div class="motifColumn">
                     <div class="pushMiddle"><h2>Ode to Your Womb</h2></div>
-                    <p>Lullaby for the birth of a baby. Featured in DINK: The Musical - Episode 6</p>
+                    <p>Lullaby to celebrate the main character's pregnancy. Featured in DINK: The Musical - Episode 6.</p>
                     <p>July 2024 • 1 mo • 31 sec listen</p>
                     <p>23 staves • 19 instruments</p>
                     <div class="pushMiddle">
