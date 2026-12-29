@@ -8,7 +8,7 @@ function loadComponent(elementId, fileUrl) {
 
 // Load components when the page opens
 window.onload = function() {
-    loadComponent('headerBar', 'header.html');
-    loadComponent('sidebar', 'sidebar.html');
-    loadComponent('footerBar', 'footer.html');
+    loadComponent('headerBar', '/header.html');
+    loadComponent('sidebar', '/sidebar.html');
+    loadComponent('footerBar', '/footer.html');
 };

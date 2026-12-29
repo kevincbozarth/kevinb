@@ -42,10 +42,13 @@ document.querySelectorAll('.pdfViewer').forEach(viewer => {
     const pages = viewer.querySelector('.pdfPages');
     const zoomDisplay = viewer.querySelector('.zoomLevel');
 
-    pdfjsLib.getDocument(pdfPath).promise.then(doc => {
+    pdfjsLib.getDocument(encodeURI(pdfPath)).promise.then(doc => {
         pdf = doc;
         viewer.querySelector('.totalPages').textContent = pdf.numPages;
         renderPDF();
+    }).catch(error => {
+        console.error('Failed to load PDF:', pdfPath, error);
+        pages.textContent = 'Unable to load PDF.';
     });
 
     async function renderPDF() {

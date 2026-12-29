@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <base href="/">
     <link rel="icon" type="image/png" href="favicon.png">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,8 +34,8 @@
     <!-- Time breakdown -->
     <div id="breakdown">
         <h1 class="sectionHeader">Development breakdown</h1>
-        <div class="flexContainer divMiddle">
-            <div class="projectShowcase projectImage pushRight">
+        <div class="flexContainer divMiddle"> <!-- Time breakdown -->
+            <div class="projectShowcase projectImage">
                 <img src="images/screenshots/Canopy time pie.png" alt="Time">
             </div>
             <div class="projectText">
@@ -51,7 +52,7 @@
         </div>
         <div class="flexContainer">
             <div>
-                <h2>Challenges I encountered</h2>
+                <h2 class="pushRight">Challenges I encountered</h2>
                 <p>1.) I worked solo, so I didn't have time or talent to draw high quality visuals.</p>
                 <p>2.) I didn't know how to use the Arcweave engine.</p>
                 <p>3.) Hundreds of other people were participating in the game jam. I needed a way to stand out.</p>
@@ -69,7 +70,7 @@
     <!-- Linear and branching dialogue -->
     <div id="dialogue">
         <h1 class="sectionHeader">Linear and branching dialogue</h1>
-        <div class ="flexContainer">
+        <div class ="flexContainer divMiddle">
             <div class="projectShowcase projectImage">
                 <img src="images/screenshots/Branching DX sample.png">
             </div>
@@ -79,7 +80,7 @@
             </div>
         </div>
         <br>
-        <div class="flexContainer">
+        <div class="flexContainer divMiddle">
             <div class="projectShowcase projectImage">
                 <img src="images/screenshots/Canopy barks.png" alt="Barks">
             </div>
@@ -93,11 +94,11 @@
     <!-- Character design -->
     <div id="character">
         <h1 class="sectionHeader">Character designs</h1>
-        <div class="flexContainer divMiddle"> <!-- Ayana -->
-            <div class="projectShowcase projectImage divRight">
+        <div class="doubleColumn divMiddle"> <!-- Ayana -->
+            <div class="projectShowcase projectImage">
                 <img src="images/screenshots/Ayana.png" alt="Ayana" style="width: 300px; height: 300px; object-fit: cover;">
             </div>
-            <div class="projectText">
+            <div class="projectText" style="min-width: 500px;">
                 <h2>Ayana the Dryad</h2>
                 <p>Role: Initial protagonist, Condition-based antagonist</p>
                 <p>Visual symbolism: Her <b>red</b> crown is opposite in color from King Scol's <b>blue</b> crown.</p>
@@ -107,11 +108,11 @@
             </div>
         </div>
         <br>
-        <div class="flexContainer"> <!-- Florella -->
+        <div class="doubleColumn divMiddle"> <!-- Florella -->
             <div class="projectShowcase projectImage divRight">
                 <img src="images/screenshots/Florella.png" alt="Florella" style="width: 300px; height: 300px; object-fit: cover;">
             </div>
-            <div class="projectText">
+            <div class="projectText" style="min-width: 500px;">
                 <h2>Florella the Dryad</h2>
                 <p>Role: Twin sister, Deceived Voluntary Sacrifice</p>
                 <p>Visual symbolism: Her <b>purple</b> crown is a mid-point between Ayana's <b>red</b> crown and King Scol's <b>blue</b> crown.</p>
@@ -121,11 +122,11 @@
             </div>
         </div>
         <br>
-        <div class="flexContainer"> <!-- Scol -->
+        <div class="doubleColumn divMiddle"> <!-- Scol -->
             <div class="projectShowcase projectImage divRight">
                 <img src="images/screenshots/Scol.png" alt="Scol" style="width: 300px; height: 300px; object-fit: cover;">
             </div>
-            <div class="projectText">
+            <div class="projectText" style="min-width: 500px;">
                 <h2>Scol the Centipede</h2>
                 <p>Role: Tyrannical king, Initial antagonist, Condition-based protagonist</p>
                 <p>Visual symbolism: His <b>blue</b> crown is opposite in color from Ayana's <b>red</b> crown. Centipedes have existed on Earth for a long time, symbolizing Scol's age.</p>
@@ -140,7 +141,7 @@
     <!-- Worldbuilding -->
     <div id="worldbuilding">
         <h1 class="sectionHeader">Worldbuilding</h1>
-        <div class="flexContainer">
+        <div class="flexContainer divMiddle">
             <div class="projectShowcase projectImage pushRight">
                 <img src="images/thumbnails/game/perpetuaThumbnail.png" alt="Scol">
             </div>
@@ -187,8 +188,8 @@
 
 <footer id="footerBar" class="footerBar flexContainer coloredBar"></footer>
 
-<script src="bars.js"></script>
+<script src="/bars.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-<script src="pdfViewer.js"></script>
+<script src="/pdfViewer.js"></script>
 
 </body>
