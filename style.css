@@ -380,10 +380,19 @@ a:active {
 
 /* Recommendation stuff */
 
+.recommendation {
+    display: flex;
+    background: #ffffff4f;
+    border: 1px solid #862ba4;
+    border-radius: 5px;
+    max-width: 70%;
+}
 .speaker {
-    padding: 8%;
-    width: 80%;
-    background: rgba(137, 137, 137, 0.265);
+    flex: 0 0 28%;
+    padding-left: 10px;
+    padding-right: 4px;
+    padding-top: 10px;
+    padding-bottom: 15px;
 }
 .speakerPic { 
     align-items: center;
@@ -391,13 +400,14 @@ a:active {
     background: rgba(255, 166, 0, 0);
     display: flex;
     padding-bottom: 15px;
+    padding-left: 15px;
 }
 .speakerPic img {
     min-width: 70px;
     max-width: 150px;
-    border-radius: 20px;
+    border-radius: 120px;
     border-color: rgba(35, 35, 35, 0.799);
-    border: 2px solid;
+    border: 1px solid;
     aspect-ratio: 1 / 1;
 }
 .speakerName {
@@ -405,22 +415,22 @@ a:active {
     background: rgba(255, 255, 0, 0);
     font-weight: bold;
     font-size: 24px;
-    font-family: 'Times New Roman', Times, serif;
+    /* font-family: 'Times New Roman', Times, serif; */
 }
 .speakerRole {
     text-align: center;
     background: rgba(255, 192, 203, 0);
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
 }
 .speakerQuote {
+    padding: 10px;
+    font-size: 18px;
     display: flex;
-    align-items: center;
-    height: 100%;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 10px;
-    padding-right: 10px;
-    background: rgba(252, 252, 252, 0.336);
+    /* align-items: center; */
+    /* background-color: red; */
+}
+.speakerQuote text {
+    margin: 0;
 }
 
 
